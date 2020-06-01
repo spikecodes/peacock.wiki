@@ -1,5 +1,3 @@
-# Privacy Statement
-
 ## Our commitment to privacy
 Peacock is dedicated to protecting your privacy from prying eyes. It's your data and should be your right to who owns it.
 
