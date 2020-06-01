@@ -1,5 +1,3 @@
-# Components
-
 Peacock strongly supports accessible transparency. This file gives you a glimpse into each and every component that makes up our browser without making you dig deep in the code to find it.
 
 Our list uses GitHub repository links for open source projects and website links for closed-source ones. License links are attached with each FOSS application.
