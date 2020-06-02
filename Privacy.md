@@ -5,7 +5,7 @@ Peacock is dedicated to protecting your privacy from prying eyes. It's your data
 
 ### What data is collected when I download Peacock?
 - Peacock does not collect nor see when you download Peacock.
-- Downloads are stored on Github ([privacy statement](https://help.github.com/en/github/site-policy/github-privacy-statement)) and the Arch User Repository ([privacy policy](https://wiki.archlinux.org/index.php/ArchWiki:Privacy_policy)).
+- Downloads are managed by Github ([privacy statement](https://help.github.com/en/github/site-policy/github-privacy-statement)) and the Arch User Repository ([privacy policy](https://wiki.archlinux.org/index.php/ArchWiki:Privacy_policy)).
 
 ### What data does Peacock store on my device?
 
